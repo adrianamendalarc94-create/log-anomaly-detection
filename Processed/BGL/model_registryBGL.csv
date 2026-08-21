@@ -1,0 +1,8 @@
+Model Name,Model Family,Training Samples,Testing Samples,Status
+logistic_regression,Classical ML,3770794,942699,Trained
+decision_tree,Classical ML,3770794,942699,Trained
+random_forest,Classical ML,3770794,942699,Trained
+xgboost,Classical ML,3770794,942699,Trained
+cnn,Deep Learning,3770794,942699,Trained
+lstm,Deep Learning,3770794,942699,Trained
+transformer,Deep Learning,3770794,942699,Trained
